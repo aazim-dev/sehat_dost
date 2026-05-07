@@ -1,0 +1,47 @@
+name: sehat_dost
+description: Offline Village Medical Assistant App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  flutter_tts: ^3.8.5
+  shared_preferences: ^2.2.2
+  provider: ^6.1.1
+  url_launcher: ^6.2.5
+  speech_to_text: ^7.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/
+    - assets/fonts/
+    - assets/images/
+
+  fonts:
+    - family: JameelNoori
+      fonts:
+        - asset: assets/fonts/Jameel Noori Nastaleeq Kasheeda.ttf
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/app_icon.png"
+  # Naye Androids ke liye ye niche wali lines lazmi hain:
+  adaptive_icon_background: "#90EE90" # Yahan apne light green ka Hex code dalein
+  adaptive_icon_foreground: "assets/images/app_icon_transparent.png"
